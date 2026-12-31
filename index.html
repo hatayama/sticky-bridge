@@ -50,6 +50,8 @@
   @media (min-width: 801px) {
     /* 縦に長い窓で、ブロックの一覧と海とボタンが離れないようにする */
     .solo #table { flex: 0 1 auto; aspect-ratio: 1; }
+    .solo #turn { display: block; }
+    .solo #turn::after { content: "（右クリック / X）"; color: var(--soft); font-size: 14px; }
   }
   @media (max-width: 800px) {
     body { height: auto; display: flex; flex-direction: column; }
